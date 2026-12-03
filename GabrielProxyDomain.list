@@ -1,0 +1,42 @@
+# 自定义代理域名
+
+# Cloudflare
+DOMAIN-SUFFIX,nodewarden.178038.xyz
+DOMAIN-SUFFIX,imgbed.178038.xyz
+DOMAIN-SUFFIX,yuandahang.workers.dev
+DOMAIN-SUFFIX,tg-notification.178038.xyz
+DOMAIN-SUFFIX,card-nav.178038.xyz
+
+
+# TMDB 电影剧集刮削
+DOMAIN-SUFFIX,themoviedb.org
+DOMAIN-SUFFIX,tmdb.org
+DOMAIN-SUFFIX,themoviedb.com
+DOMAIN-SUFFIX,tmdb.com
+
+# TVDB 剧集分集信息
+DOMAIN-SUFFIX,thetvdb.com
+DOMAIN-SUFFIX,thetvdb.org
+DOMAIN-SUFFIX,tvdb.com
+
+# 高清海报背景素材
+DOMAIN-SUFFIX,fanart.tv
+
+# IMDB 影片评分演职员
+DOMAIN-SUFFIX,imdb.com
+
+# 字幕源
+DOMAIN-SUFFIX,opensubtitles.org
+
+# Emby 元数据辅助接口
+DOMAIN-SUFFIX,metadataapi.net
+
+# Trakt 影视合集追剧
+DOMAIN-SUFFIX,trakt.tv
+
+# 简易影视元数据接口
+DOMAIN-SUFFIX,omdbapi.com
+
+# 音乐刮削音源信息
+DOMAIN-SUFFIX,musicbrainz.org
+DOMAIN-SUFFIX,last.fm
