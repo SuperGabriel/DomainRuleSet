@@ -40,3 +40,18 @@ DOMAIN-SUFFIX,omdbapi.com
 # 音乐刮削音源信息
 DOMAIN-SUFFIX,musicbrainz.org
 DOMAIN-SUFFIX,last.fm
+
+# 98堂
+DOMAIN-SUFFIX,sehuatang.net
+DOMAIN-SUFFIX,dmn12.vip
+DOMAIN-SUFFIX,djhdhs.us
+DOMAIN-SUFFIX,ymawv.la
+DOMAIN-SUFFIX,ewrewej.la
+DOMAIN-SUFFIX,ldkms.la
+DOMAIN-SUFFIX,2qq42.us
+DOMAIN-SUFFIX,w4kmzkm.com
+DOMAIN-SUFFIX,zq1by.com
+DOMAIN-SUFFIX,tu.ewrewej.la
+
+# Javrate 字幕源
+DOMAIN-SUFFIX,javrate.com
