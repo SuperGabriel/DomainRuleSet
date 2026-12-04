@@ -62,7 +62,10 @@ DOMAIN-SUFFIX,home-assistant.io
 DOMAIN-SUFFIX,hacs.vip
 
 # 影巢
-re0.me
+DOMAIN-SUFFIX,re0.me
 
 # 癫影
-madow.tv
+DOMAIN-SUFFIX,madow.tv
+
+# AVBASE
+DOMAIN-SUFFIX,avbase.net
