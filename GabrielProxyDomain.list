@@ -56,3 +56,13 @@ DOMAIN-SUFFIX,tp.mllsh.com
 
 # Javrate 字幕源
 DOMAIN-SUFFIX,javrate.com
+
+# Homeassistant
+DOMAIN-SUFFIX,home-assistant.io
+DOMAIN-SUFFIX,hacs.vip
+
+# 影巢
+re0.me
+
+# 癫影
+madow.tv
